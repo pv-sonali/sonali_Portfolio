@@ -264,8 +264,8 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **P V Sonali**
 
-- LinkedIn: [P V Sonali](https://www.linkedin.com/in/sonali-p-v-3b659533a)
-- GitHub: [@sonali589](https://github.com/sonali589)
+- LinkedIn: [P V Sonali](https://www.linkedin.com/in/pvsonali)
+- GitHub: [@pv-sonali](https://github.com/pv-sonali)
 - LeetCode: [@pv_sonali23](https://leetcode.com/u/pv_sonali23)
 - Email: pvsonali.official@gmail.com
 

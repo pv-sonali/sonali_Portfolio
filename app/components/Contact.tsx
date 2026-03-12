@@ -191,7 +191,7 @@ export default function Contact() {
               </h4>
               <div className="flex gap-4">
                 <a
-                  href="https://www.linkedin.com/in/sonali-p-v-3b659533a"
+                  href="https://www.linkedin.com/in/pvsonali"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 bg-white/5 hover:bg-white/10 rounded-lg transition-smooth hover:scale-110 text-[#00F5FF]"
@@ -202,7 +202,7 @@ export default function Contact() {
                   </svg>
                 </a>
                 <a
-                  href="https://github.com/sonali589"
+                  href="https://github.com/pv-sonali"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 bg-white/5 hover:bg-white/10 rounded-lg transition-smooth hover:scale-110 text-[#00F5FF]"

@@ -32,7 +32,6 @@ export default function Education() {
     degree: 'Bachelor of Technology (BTech)',
     institution: 'The Apollo University',
     year: '2024 – 2028',
-    status: 'Currently in Second Year',
     description: 'Pursuing BTech with a focus on Computer Science and Engineering, specializing in full-stack web development and software engineering.',
     achievements: [
       'Strong academic performance',
@@ -67,15 +66,9 @@ export default function Education() {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}
         >
-          {/* Timeline Line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#00F5FF] via-[#FF00E5] to-[#FF00E5]"></div>
-
           {/* Education Card */}
-          <div className="relative flex justify-center">
-            {/* Timeline Dot */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 -top-3 w-6 h-6 rounded-full bg-gradient-to-r from-[#00F5FF] to-[#FF00E5] border-4 border-[#0A0A0A] glow"></div>
-
-            <div className="w-full max-w-2xl pt-8">
+          <div className="flex justify-center">
+            <div className="w-full max-w-2xl">
               <div className="glass p-8 rounded-2xl hover:shadow-2xl hover:shadow-[#00F5FF]/20 transition-all hover:scale-105">
                 {/* Year Badge */}
                 <div className="inline-block px-4 py-2 bg-gradient-to-r from-[#00F5FF] to-[#FF00E5] rounded-full text-sm font-semibold mb-4">
@@ -88,10 +81,6 @@ export default function Education() {
 
                 <p className="text-xl text-[#FF00E5] mb-2">
                   {education.institution}
-                </p>
-
-                <p className="text-[#00F5FF] font-semibold mb-4">
-                  📚 {education.status}
                 </p>
 
                 <p className="text-gray-300 mb-6 leading-relaxed">
@@ -119,27 +108,6 @@ export default function Education() {
                   ))}
                 </div>
               </div>
-            </div>
-
-            {/* Decorative Element */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 -bottom-3 w-6 h-6">
-              <div className="w-full h-full rounded-full bg-[#FF00E5] border-4 border-[#0A0A0A] animate-pulse"></div>
-            </div>
-          </div>
-
-          {/* Additional Info Card */}
-          <div
-            className={`mt-12 transition-all duration-1000 delay-400 ${
-              isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}
-          >
-            <div className="glass p-6 rounded-2xl text-center">
-              <p className="text-gray-300 text-lg">
-                🎓 Currently building a strong foundation in{' '}
-                <span className="text-[#00F5FF] font-semibold">
-                  Computer Science & Engineering
-                </span>
-              </p>
             </div>
           </div>
         </div>
